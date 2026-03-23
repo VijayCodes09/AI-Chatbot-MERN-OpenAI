@@ -10,7 +10,7 @@ An AI-powered chatbot built with the **MERN stack** (MongoDB, Express.js, React.
 - **User Authentication** with secure login/signup  
 - **Chat History** stored in MongoDB  
 - Responsive and clean UI built with React.js  
-- `.gitignore` to exclude unnecessary files  
+- `.gitignore` to exclude unnecessary files  no Buddha Georgia my phone
 - Fully functional MERN stack backend  
 
 ---
@@ -19,14 +19,14 @@ An AI-powered chatbot built with the **MERN stack** (MongoDB, Express.js, React.
 
 - **Frontend:** React.js, TailwindCSS (or your CSS framework)  
 - **Backend:** Node.js, Express.js  
-- **Database:** MongoDB  
-- **AI Integration:** OpenAI API  
+- **Database:** PineCone  
+- **AI Integration:** Gemini GROK 
 - **Authentication:** JWT or Firebase Auth  
 - **Deployment:** Vercel / Render / Heroku  
 
 ---
 
-## 📦 Installation
+## 📦 InstallationYou're not
 
 Clone the repository:
 ```bash
